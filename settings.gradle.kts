@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "AegisGuard"
 include(":app")
+ 
